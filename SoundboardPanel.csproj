@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>SoundboardPanel</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <!-- Change this to your Gorilla Tag install folder -->
+    <GT>C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag</GT>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GT)\BepInEx\core\BepInEx.dll" />
+    <Reference Include="$(GT)\Gorilla Tag_Data\Managed\Assembly-CSharp.dll" />
+    <Reference Include="$(GT)\Gorilla Tag_Data\Managed\UnityEngine.dll" />
+    <Reference Include="$(GT)\Gorilla Tag_Data\Managed\UnityEngine.CoreModule.dll" />
+    <Reference Include="$(GT)\Gorilla Tag_Data\Managed\UnityEngine.AudioModule.dll" />
+    <Reference Include="$(GT)\Gorilla Tag_Data\Managed\UnityEngine.XRModule.dll" />
+    <Reference Include="$(GT)\Gorilla Tag_Data\Managed\UnityEngine.UnityWebRequestModule.dll" />
+    <Reference Include="$(GT)\Gorilla Tag_Data\Managed\UnityEngine.UnityWebRequestAudioModule.dll" />
+  </ItemGroup>
+</Project>
